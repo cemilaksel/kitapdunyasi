@@ -1,0 +1,16 @@
+/* admin.css - Admin Paneli Stilleri */
+.admin-stats {
+  margin-bottom: 2rem;
+}
+
+.category-bar {
+  height: 8px;
+  background-color: var(--color-light-gray);
+  border-radius: var(--radius);
+}
+
+.category-bar-fill {
+  height: 100%;
+  background-color: var(--color-primary);
+  border-radius: var(--radius);
+}

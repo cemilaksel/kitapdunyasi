@@ -1,11 +1,22 @@
-<div align="center">
+# KitapDünyası - SAP ABAP Entegreli Kitap Satış Sitesi
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Bu proje, MVC (Model-View-Controller) ve SRP (Single Responsibility Principle) mimarisi kullanılarak, tamamen vanilla JavaScript (ES Modules) ile geliştirilmiş bir kitap satış platformudur.
 
-  <h1>Built with AI Studio</h2>
+## Teknolojiler
+- HTML5 & CSS3 (Custom Variables, Mobile First)
+- Vanilla JavaScript (ES Module System)
+- Mock SAP ABAP Veritabanı (11 Tablo JSON)
+- LocalStorage (Sepet, Favori, Yorumlar, Tema)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Özellikler
+- **MVC Yapısı:** Veri, Görünüm ve Kontrol katmanları kesin çizgilerle ayrılmıştır.
+- **SAP Entegrasyonu:** Adres yapısı 5 tablo üzerinden (Ülke -> Bölge -> Şehir -> Cadde -> Adres) çözümlenmektedir.
+- **Admin Paneli:** 12 farklı istatistik, kategori dağılımı ve SAP tablo eşleştirme görünümü.
+- **Responsive:** Tüm cihazlarla tam uyumlu (320px - 1440px+).
+- **Koyu Tema:** Göz yormayan gece modu desteği.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Kurulum ve Çalıştırma
+Statik bir proje olduğu için herhangi bir `npm install` gerektirmez. `index.html` dosyasını tarayıcıda açmanız yeterlidir.
 
-</div>
+## Geliştirici
+- Yapay Zeka Desteği ile KitapDünyası Ekibi

@@ -1,0 +1,28 @@
+/**
+ * cart.css - Sepet Sayfası Stilleri
+ */
+.cart-table {
+  background: var(--color-white);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.cart-row:hover {
+  background-color: var(--color-light-gray);
+}
+
+@media (max-width: 639px) {
+  .cart-header {
+    display: none !important;
+  }
+  .cart-row {
+    grid-template-columns: 1fr !important;
+    text-align: center;
+    gap: 1rem;
+    position: relative;
+  }
+  .cart-row input {
+    margin: 0 auto;
+  }
+}

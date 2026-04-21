@@ -1,0 +1,30 @@
+/* responsive.css - Mobil Breakpointleri */
+@media (max-width: 639px) {
+  .book-grid {
+    grid-template-columns: 1fr;
+  }
+  .search-bar {
+    display: none; /* Mobilde arama barını gizle veya küçült */
+  }
+  .sub-nav ul {
+    gap: 1rem;
+    overflow-x: auto;
+    justify-content: flex-start;
+    padding-bottom: 0.5rem;
+  }
+  .header-actions {
+    gap: 0.8rem;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .book-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .book-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
